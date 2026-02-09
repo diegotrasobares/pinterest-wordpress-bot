@@ -1,0 +1,47 @@
+# Environment
+.env
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# IDE
+.history/
+.vscode/
+*.swp
+
+# Logs
+*.log
+cron_logs/
+
+# Output files
+output/*.png
+output/*.jpg
+output/*.csv
+output/*.json
+output/*.html
+!output/.gitkeep
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Temp
+*.bak
+*.tmp
+
+# OS
+.DS_Store
+Thumbs.db
